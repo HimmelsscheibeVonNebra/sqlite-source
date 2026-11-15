@@ -1,0 +1,21 @@
+{
+  "version": "3.54.1",
+  "tag": "version-3.54.1",
+  "releaseDate": "2026-10-16",
+  "versionString": "3.54.1 2026-10-16 14:45:20 555e07ef...",
+  "srcTotalLines": 223293,
+  "srcFiles": 150,
+  "srcCFiles": 125,
+  "testFiles": 1199,
+  "toolFiles": 95,
+  "extModules": 15,
+  "keywords": 148,
+  "parseYLines": 2173,
+  "parseCLines": 6338,
+  "kwHashLines": 482,
+  "opcodesLines": 239,
+  "lemonLines": 6074,
+  "mkkeywordLines": 722,
+  "sqlite3cLines": 271131,
+  "makeTail": "cc -DNDEBUG -fPIC -O2 -g ... -o sqlite3 shell.c sqlite3.c"
+}
